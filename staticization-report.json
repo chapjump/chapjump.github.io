@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "project": "project-13142646",
+  "generated_at": "2026-08-21 14:30:53",
+  "chrome": "E:\\playwright-browsers\\chromium-1187\\chrome-win\\chrome.exe",
+  "routes": [
+    "/",
+    "/about",
+    "/comic/comic-001",
+    "/comic/comic-002",
+    "/comic/comic-003",
+    "/comic/comic-004",
+    "/comic/comic-005",
+    "/comic/comic-006",
+    "/comic/comic-007",
+    "/comic/comic-011",
+    "/comic/comic-012",
+    "/comic/comic-013",
+    "/comic/comic-014",
+    "/comics",
+    "/faq",
+    "/guide"
+  ],
+  "route_count": 16,
+  "missing_assets": [],
+  "warnings": [
+    "缺失的非关键本地资源：/vite.svg"
+  ]
+}
